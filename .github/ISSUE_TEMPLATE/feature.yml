@@ -1,0 +1,32 @@
+name: 기능
+description: 새 기능이나 개선할 작업을 적어요.
+title: "영역: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: why
+    attributes:
+      label: 왜 필요한가요
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: 할 일
+      placeholder: |
+        - [ ] ...
+        - [ ] ...
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: 완료 기준
+      description: 무엇이 되면 끝난 일인지 적어요.
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: 참고
+      description: 제외할 범위, 관련 이슈, 디자인 링크 등을 적어요.

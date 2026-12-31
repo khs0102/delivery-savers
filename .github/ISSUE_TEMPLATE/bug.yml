@@ -1,0 +1,31 @@
+name: 버그
+description: 잘못 동작하는 부분을 알려요.
+title: "영역: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: actual
+    attributes:
+      label: 어떤 문제가 있나요
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 재현 방법
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 원래 어떻게 되어야 하나요
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: 참고
+      description: 실행 환경, 로그, 스크린샷 등을 적어요. 비밀값은 지워요.
