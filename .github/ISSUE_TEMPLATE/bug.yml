@@ -1,4 +1,4 @@
-name: 버그
+name: 버그 신고
 description: 잘못 동작하는 부분을 알려요.
 title: "영역: "
 labels: ["bug"]
